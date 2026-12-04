@@ -1,10 +1,10 @@
-# An introduction to Infill Sort
+# Inventing Infill Sort
 
 *By Peter Nooteboom, PhD*
 
-A lab result can show up on a patient's timeline hours after the specimen was drawn. Now imagine four late results all belong between the same two entries. Why should the computer move the same records aside four times?
+I created **Infill Sort**, a new stable array sorting algorithm for records that arrive late. A lab result can show up on a patient’s timeline hours after the specimen was drawn. If four late results belong between the same two entries, why move the same records aside four times?
 
-That question led me to **Infill Sort**. The first late result identifies a gap in the timeline. Each result that follows can join the group if it fits between those same two neighbors, even when the results arrive out of order. Infill Sort puts the group in order and makes room for it once.
+Suppose two neighboring entries are at 9 and 10 a.m. A result with a draw time of 9:40 arrives, followed by results from 9:10, 9:50 and 9:20. The first result identifies the gap. Each arrival can join the group until one falls outside those same two neighbors. Here, all four fit even though their times jump back and forth. Infill Sort orders them by draw time and inserts them together. The later entries move aside once.
 
 In a benchmark of 359 out-of-order lab timelines from the public eICU demo, at least two consecutive arrivals fit the same gap in 323 timelines. Grouping reduced relocations of previously filed records from 119,479 to 22,757. On the test machine, Infill Sort took about a third as long as the TimSort implementation in that comparison.
 

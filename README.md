@@ -1,6 +1,6 @@
 # Infill Sort
 
-*A stable array sorting algorithm by Peter Nooteboom, PhD.*
+*A new stable array sorting algorithm by Peter Nooteboom, PhD.*
 
 **When several late records belong in the same gap, put them in order and make room once.**
 
@@ -75,6 +75,6 @@ build/test-infill
 
 ## Citation and background
 
-Peter Nooteboom describes what prompted Infill Sort and how it performed on patient timelines in the [author’s introduction](docs/announcement.md). [Software citation](CITATION.cff)
+Peter Nooteboom describes the design and what the lab benchmarks showed in his introduction. [Inventing Infill Sort](docs/announcement.md) · [Software citation](CITATION.cff)
 
 Riku Saikkonen described grouping unordered keys headed for one insertion point in a search tree in 2009. Infill Sort applies that idea to a stable array sort. [Saikkonen, §7.3, pp. 116–117](https://aaltodoc.aalto.fi/bitstreams/9a781757-4b1e-44e4-b8ef-460e11f2fc72/download#page=134) · [Benchmark dependencies and licenses](benchmarks/vendor/README.md)
