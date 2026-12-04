@@ -1,0 +1,18 @@
+name: Correctness
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Python reference and independent gap oracle
+        run: python3 -B -m unittest discover -s tests -v
+      - name: C++17 stable sorting and move-only records
+        run: |
+          mkdir -p build
+          c++ -std=c++17 -O2 -Wall -Wextra -pedantic tests/test_infill.cpp -o build/test-infill
+          build/test-infill
+      - name: Compare all methods on synthetic inputs
+        run: python3 -B benchmarks/run.py --epochs 1 --processes 1 --output build/smoke

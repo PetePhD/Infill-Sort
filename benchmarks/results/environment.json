@@ -1,0 +1,23 @@
+{
+  "system": "Darwin",
+  "os_version": "27.3",
+  "architecture": "arm64",
+  "c_compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "cpp_compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "c_flags": [
+    "-std=c11",
+    "-O3",
+    "-DNDEBUG",
+    "-fno-strict-aliasing"
+  ],
+  "cpp_flags": [
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG"
+  ],
+  "python": "3.14.5",
+  "processes": 2,
+  "warmup_epochs_per_process": 1,
+  "measured_epochs_per_process": 9,
+  "timed_stable_sorts": 211248
+}
