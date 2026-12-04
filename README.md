@@ -75,6 +75,6 @@ build/test-infill
 
 ## Citation and background
 
-Peter Nooteboom describes the design and what the lab benchmarks showed in his introduction. [Inventing Infill Sort](docs/announcement.md) · [Software citation](CITATION.cff)
+Peter Nooteboom describes the design and what the lab benchmarks showed in his introduction. [Infill Sort](docs/announcement.md) · [Software citation](CITATION.cff)
 
 Riku Saikkonen described grouping unordered keys headed for one insertion point in a search tree in 2009. Infill Sort applies that idea to a stable array sort. [Saikkonen, §7.3, pp. 116–117](https://aaltodoc.aalto.fi/bitstreams/9a781757-4b1e-44e4-b8ef-460e11f2fc72/download#page=134) · [Benchmark dependencies and licenses](benchmarks/vendor/README.md)

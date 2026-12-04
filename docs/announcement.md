@@ -1,4 +1,4 @@
-# Inventing Infill Sort
+# Infill Sort
 
 *By Peter Nooteboom, PhD*
 
